@@ -4,7 +4,16 @@ I build web apps and like tracing what happens after you click a button, from th
 
 I'm pursuing an M.Tech in Computing Systems and Infrastructure at BITS Pilani.
 
-<img src="https://skillicons.dev/icons?i=js,react,nodejs,express,postgres,docker,nginx,git" alt="JavaScript, React, Node.js, Express, PostgreSQL, Docker, Nginx and Git" width="336" />
+<p>
+  <img src="https://skillicons.dev/icons?i=js" title="JavaScript" alt="JavaScript" width="40" />
+  <img src="https://skillicons.dev/icons?i=react" title="React" alt="React" width="40" />
+  <img src="https://skillicons.dev/icons?i=nodejs" title="Node.js" alt="Node.js" width="40" />
+  <img src="https://skillicons.dev/icons?i=express" title="Express.js" alt="Express.js" width="40" />
+  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" width="40" />
+  <img src="https://skillicons.dev/icons?i=docker" title="Docker" alt="Docker" width="40" />
+  <img src="https://skillicons.dev/icons?i=nginx" title="Nginx" alt="Nginx" width="40" />
+  <img src="https://skillicons.dev/icons?i=git" title="Git" alt="Git" width="40" />
+</p>
 
 ### Selected work
 
