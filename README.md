@@ -1,83 +1,22 @@
-# Hi, I'm Sree.
+## Hey, I'm Sree.
 
-**Web Developer in Progress | Full-Stack Development | DevOps**
+I build web apps and like tracing what happens after you click a button, from the browser to the database and back.
 
-Beginner developer interested in building practical applications and understanding the engineering behind them. Currently expanding my knowledge of web development, backend systems, and deployment workflows.
+I'm pursuing an M.Tech in Computing Systems and Infrastructure at BITS Pilani.
 
-[Portfolio](https://sree-dev-portfolio.vercel.app/) · [GitHub](https://github.com/Imissh3r)
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,express,postgres,docker,nginx,git" alt="JavaScript, React, Node.js, Express, PostgreSQL, Docker, Nginx and Git" width="336" />
 
----
+### Selected work
 
-### About Me
+**[Health-Aware Deployment](https://github.com/Imissh3r/health-aware-deployment)** · *M.Tech dissertation*
 
-- M.Tech student in Computer Systems and Infrastructure.
-- Interested in full-stack development, software engineering, and DevOps.
-- Continuously learning through hands-on projects and independent study.
-- Currently exploring containerization, deployment automation, and application monitoring.
-- Focused on writing maintainable code and building reliable applications.
+What if an app passes its health checks but still fails real requests? I built a controller that tests a new version before routing traffic to it and switches back if it detects repeated failures after rollout.
 
----
-
-### Tech Stack
-
-**Languages & Web Development**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-
-**Tools & Technologies**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**[CineLens](https://github.com/Imissh3r/cinelens)** · Discover movies to watch next.  
+**[Travel Journal](https://github.com/Imissh3r/travel-journal)** · Document trips and travel memories.
 
 ---
 
-### Selected Projects
+Off the keyboard, I'm usually reading manga, watching anime, or listening to hip-hop.
 
-**[CineLens](https://github.com/Imissh3r/cinelens)**  
-A movie discovery application.
-
-**[Travel Journal](https://github.com/Imissh3r/travel-journal)**  
-A web application for documenting travel experiences.
-
-**[Calculator](https://github.com/Imissh3r/calculator)**  
-A browser-based calculator built with JavaScript.
-
-**[Etch-a-Sketch](https://github.com/Imissh3r/etch-a-sketch)**  
-An interactive drawing application.
-
----
-
-### Current Focus
-
-**M.Tech Dissertation**
-
-*Design and Evaluation of Health-Aware Deployment and Recovery for Containerized Web Applications.*
-
-Exploring automated deployment validation, application health monitoring, failure detection, and recovery mechanisms for containerized web applications.
-
-**Learning & Development**
-
-- Full-stack application development
-- Docker and containerized environments
-- DevOps and deployment workflows
-- Application monitoring and reliability
-
----
-
-### Beyond Code
-
-Interested in anime, manga, music, and electronics.
-
-Always curious. Always learning.
-
----
-
-### Connect
-
-- [Portfolio](https://sree-dev-portfolio.vercel.app/)
-- [GitHub](https://github.com/Imissh3r)
+Hardware? Yep. I'm into electronics and robotics too.
